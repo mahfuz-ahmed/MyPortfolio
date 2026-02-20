@@ -40,3 +40,13 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# Build and log files
+*.log
+last_errors.txt
+build_*.log
+full_build.log
+/dist
+/tmp
+/out-tsc
+/.angular
