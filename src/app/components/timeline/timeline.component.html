@@ -1,0 +1,70 @@
+<section class="timeline-section">
+    <div class="timeline-bg"></div>
+
+    <div class="timeline-container">
+        <!-- Section Header -->
+        <div class="section-header animate-fade-in">
+            <span class="section-subtitle">Career Journey</span>
+            <h2 class="section-title">Experience & Achievements</h2>
+            <p class="section-description">
+                A timeline of professional growth, key milestones,
+                and continuous learning throughout my development
+                career.
+            </p>
+        </div>
+
+        <!-- Timeline -->
+        <div class="timeline-items">
+            <div *ngFor="let event of timelineEvents; let i = index" class="timeline-item animate-fade-in"
+                [class.fade-in]="i % 2 !== 0" [class.slide-in-left]="i % 2 === 0" [class.slide-in-right]="i % 2 !== 0">
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-card group">
+                    <div class="timeline-header">
+                        <div class="timeline-icon">
+                            <lucide-icon [name]="event.icon" class="icon-white"></lucide-icon>
+                        </div>
+                        <div class="timeline-info">
+                            <span class="timeline-period">{{event.year}}</span>
+                            <h3 class="timeline-title group-hover-text-primary">{{event.title}}</h3>
+                            <p class="timeline-company">{{event.company}}</p>
+                        </div>
+                    </div>
+
+                    <p class="timeline-description">
+                        {{event.description}}
+                    </p>
+
+                    <ul *ngIf="event.achievements.length > 0" class="timeline-achievements">
+                        <li *ngFor="let achievement of event.achievements">
+                            {{achievement}}
+                        </li>
+                    </ul>
+
+                    <div class="timeline-skills" *ngIf="event.type !== 'education'">
+                        <span class="skill-badge" *ngIf="event.type === 'work'">Angular</span>
+                        <span class="skill-badge" *ngIf="event.type === 'work'">.NET</span>
+                        <span class="skill-badge" *ngIf="event.type === 'work'">Azure</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom CTA -->
+        <div class="timeline-cta animate-fade-in" style="animation-delay: 500ms">
+            <div class="timeline-cta-card">
+                <p class="timeline-cta-text">
+                    Want to learn more about my experience?
+                </p>
+
+                <a href="https://drive.google.com/file/d/1t0fWHv9K6EZQ-rmC_47pmu5cE-M_vYt7/view?usp=sharing"
+                    target="_blank" rel="noopener noreferrer" class="timeline-cta-btn">
+                    Download Resume
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+</section>

@@ -1,0 +1,74 @@
+<section class="hero-section">
+  <div class="hero-bg"></div>
+
+  <!-- Decorative particles -->
+  <div class="particles">
+    <div *ngFor="let p of particles" class="particle animate-float" [style.left]="p.left" [style.top]="p.top"
+      [style.animation-delay]="p.delay" [style.animation-duration]="p.duration">
+    </div>
+  </div>
+
+  <div class="hero-container">
+    <!-- Left Content -->
+    <div class="hero-text animate-fade-in">
+      <span class="hero-badge">Software Engineer | Full Stack Developer</span>
+
+      <h1 class="hero-title">
+        Hi, I'm
+        <span class="gradient-text">Mahfuz Ahmed</span>
+        <br />
+        Building Enterprise Solutions
+      </h1>
+
+      <p class="hero-subtitle">
+        3+ years of hands-on experience specializing in Angular, ASP.NET Core Web API, and MSSQL.
+        Strong problem-solving skills with a track record of resolving production issues and
+        building scalable enterprise applications.
+      </p>
+
+      <div class="hero-actions">
+        <button class="btn-primary" (click)="scrollTo('projects')">
+          View Projects
+          <lucide-icon [name]="ArrowRight" class="w-5 h-5"></lucide-icon>
+        </button>
+        <button class="btn-secondary" (click)="scrollTo('contact')">
+          Contact Me
+        </button>
+      </div>
+
+      <!-- Stats -->
+      <div class="hero-stats">
+        <div *ngFor="let stat of stats" class="stat-item">
+          <h3 class="gradient-text">{{stat.value}}</h3>
+          <p>{{stat.label}}</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Content -->
+    <div class="hero-image-wrapper animate-fade-in" style="animation-delay: 0.2s">
+      <div class="image-frame">
+        <img src="assets/img/mh.jpg" alt="Developer" />
+        <div class="image-overlay"></div>
+      </div>
+
+      <!-- Floating Available Badge -->
+      <div class="floating-badge animate-float">
+        <div class="status-dot animate-pulse-glow"></div>
+        <div class="badge-text">
+          <div class="title">Available for Work</div>
+          <div class="subtitle">Open to opportunities</div>
+        </div>
+      </div>
+
+      <!-- Decorative blurs -->
+      <div class="blur-blob blob-1"></div>
+      <div class="blur-blob blob-2"></div>
+    </div>
+  </div>
+
+  <!-- Scroll Scroll Indicator -->
+  <div class="scroll-indicator animate-bounce">
+    <div class="scroll-dot"></div>
+  </div>
+</section>

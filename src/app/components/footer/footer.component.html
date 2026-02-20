@@ -1,0 +1,67 @@
+<footer class="footer-section">
+    <div class="footer-bg"></div>
+
+    <div class="footer-container">
+        <div class="footer-grid">
+            <!-- Brand -->
+            <div class="footer-brand footer-col">
+                <div class="brand-wrapper">
+                    <div class="brand-icon">
+                        <lucide-icon [name]="Code2" class="w-6 h-6"></lucide-icon>
+                    </div>
+                    <div class="brand-text">
+                        <h3>Full Stack Developer</h3>
+                        <p>Building Enterprise Solutions</p>
+                    </div>
+                </div>
+                <p class="brand-description">
+                    Specializing in Angular and ASP.NET Core. Passionate about creating
+                    scalable, maintainable applications that drive business growth.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li *ngFor="let item of quickLinks">
+                        <a [href]="'#' + item.toLowerCase()" class="footer-link">
+                            {{item}}
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul class="footer-links">
+                    <li *ngFor="let item of services">
+                        <a href="#" class="footer-link">{{item}}</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="footer-divider"></div>
+
+        <!-- Bottom Section -->
+        <div class="footer-bottom">
+            <!-- Copyright -->
+            <div class="copyright">
+                <span>© {{currentYear}} Full Stack Developer. Made with</span>
+                <lucide-icon [name]="Heart" class="heart-icon"></lucide-icon>
+                <span>and Angular + ASP.NET Core</span>
+            </div>
+
+            <!-- Social Links -->
+            <div class="footer-socials">
+                <a *ngFor="let social of socials" [href]="social.href" [attr.aria-label]="social.label"
+                    class="social-link">
+                    <lucide-icon [name]="social.icon" class="w-5 h-5"></lucide-icon>
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>

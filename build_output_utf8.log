@@ -1,0 +1,213 @@
+﻿[33mΓ¥»[39m Building...
+[32mΓ£ö[39m Building...
+Application bundle generation failed. [5.605 seconds]
+
+npx : [1m[31m[31mX [41;
+31m[[41;97mERROR[41;31m]
+[0m [1mTS2593: Cannot 
+find name 'describe'. Do 
+you need to install type 
+definitions for a test 
+runner? Try `npm i 
+--save-dev @types/jest` or 
+`npm i --save-dev 
+@types/mocha` and then add 
+'jest' or 'mocha' to the 
+types field in your 
+tsconfig.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+At line:1 char:1
++ npx ng build > 
+build_output.log 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpeci    fied: 
+([1m[31m    
+[31mX...r-compile    
+r][0m:String) []    , 
+RemoteException
+    + FullyQualifiedE    
+rrorId : NativeCo    
+mmandError
+ 
+
+    src/app/app.component.s
+pec.ts:4:0:
+[37m      4 Γöé [32mdescr
+ibe[37m('AppComponent', 
+() => {
+        Γò╡ 
+[32m~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERR
+OR[41;31m][0m 
+[1mTS2304: Cannot find 
+name 'beforeEach'.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/app.component.s
+pec.ts:5:2:
+[37m      5 Γöé   
+[32mbeforeEach[37m(async 
+() => {
+        Γò╡   
+[32m~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERR
+OR[41;31m][0m 
+[1mTS2593: Cannot find 
+name 'it'. Do you need to 
+install type definitions 
+for a test runner? Try 
+`npm i --save-dev 
+@types/jest` or `npm i 
+--save-dev @types/mocha` 
+and then add 'jest' or 
+'mocha' to the types field 
+in your tsconfig.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/app.component.s
+pec.ts:11:2:
+[37m      11 Γöé   
+[32mit[37m('should 
+create the app', () => {
+         Γò╡   [32m~~[0m
+
+
+[31mX [41;31m[[41;97mERR
+OR[41;31m][0m 
+[1mTS2304: Cannot find 
+name 'expect'.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/app.component.s
+pec.ts:14:4:
+[37m      14 Γöé     [32m
+expect[37m(app).toBeTruthy
+();
+         Γò╡     
+[32m~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERR
+OR[41;31m][0m 
+[1mTS2593: Cannot find 
+name 'it'. Do you need to 
+install type definitions 
+for a test runner? Try 
+`npm i --save-dev 
+@types/jest` or `npm i 
+--save-dev @types/mocha` 
+and then add 'jest' or 
+'mocha' to the types field 
+in your tsconfig.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/app.component.s
+pec.ts:17:2:
+[37m      17 Γöé   
+[32mit[37m(`should have 
+the 'react-to-angular' 
+title`, () => {
+         Γò╡   [32m~~[0m
+
+
+[31mX [41;31m[[41;97mERR
+OR[41;31m][0m 
+[1mTS2304: Cannot find 
+name 'expect'.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/app.component.s
+pec.ts:20:4:
+[37m      20 Γöé     [32m
+expect[37m(app.title).toEq
+ual('react-to-angular');
+         Γò╡     
+[32m~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERR
+OR[41;31m][0m 
+[1mTS2593: Cannot find 
+name 'it'. Do you need to 
+install type definitions 
+for a test runner? Try 
+`npm i --save-dev 
+@types/jest` or `npm i 
+--save-dev @types/mocha` 
+and then add 'jest' or 
+'mocha' to the types field 
+in your tsconfig.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/app.component.s
+pec.ts:23:2:
+[37m      23 Γöé   
+[32mit[37m('should 
+render title', () => {
+         Γò╡   [32m~~[0m
+
+
+[31mX [41;31m[[41;97mERR
+OR[41;31m][0m 
+[1mTS2304: Cannot find 
+name 'expect'.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/app.component.s
+pec.ts:27:4:
+[37m      27 Γöé     [32m
+expect[37m(compiled.queryS
+elector('h1')?.textContent)
+.toContain('H...
+         Γò╡     
+[32m~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERR
+OR[41;31m][0m 
+[1mNG5002: Incomplete 
+block "example". If you 
+meant to write the @ 
+character, you should use 
+the "&#64;" HTML entity 
+instead.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/components/cont
+act.component.html:49:41:
+[37m      49 Γöé          
+                       deve
+loper[32m@example[37m.com
+         Γò╡               
+                           
+[32m~~~~~~~~[0m
+
+  Error occurs in the 
+template of component 
+ContactComponent.
+
+    src/app/components/cont
+act.component.ts:10:15:
+[37m      10 Γöé   
+templateUrl: [32m'./contac
+t.component.html'[37m
+         Γò╡               
+ [32m~~~~~~~~~~~~~~~~~~~~~
+~~~~~[0m
+
+[39m[22m

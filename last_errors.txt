@@ -1,0 +1,100 @@
+﻿development --verbose 
+> full_build.log 2 ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : 
+NotSpecified    : 
+(:String) [], Rem    
+oteException
+    + 
+FullyQualifiedErr    
+orId : NativeComman   
+ dError
+ 
+  polyfills.js       
+88.1kb
+  polyfills.js.map  
+189.6kb
+
+Done in 59ms
+X [ERROR] NG5002: 
+Incomplete block 
+"example". If you 
+meant to write the @ 
+character, you should 
+use the "&#64;" HTML 
+entity instead. 
+[plugin 
+angular-compiler]
+
+    src/app/components
+/contact.component.htm
+l:49:41:
+      49 Γöé          
+                      
+ developer@example.com
+         Γò╡          
+                      
+          ~~~~~~~~
+
+  Error occurs in the 
+template of component 
+ContactComponent.
+
+    src/app/components
+/contact.component.ts:
+10:15:
+      10 Γöé   
+templateUrl: './contac
+t.component.html'
+         Γò╡          
+      ~~~~~~~~~~~~~~~~
+~~~~~~~~~~
+
+1 error
+[32mΓ£ö[39m Building...
+Application bundle generation failed. [4.948 seconds]
+
+[1m[31m[31mX [41;3
+1m[[41;97mERROR[41;3
+1m][0m [1mNG5002: 
+Incomplete block 
+"example". If you 
+meant to write the @ 
+character, you should 
+use the "&#64;" HTML 
+entity instead.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/components
+/contact.component.htm
+l:49:41:
+[37m      49 Γöé     
+                      
+      developer[32m@e
+xample[37m.com
+         Γò╡          
+                      
+          
+[32m~~~~~~~~[0m
+
+  Error occurs in the 
+template of component 
+ContactComponent.
+
+    src/app/components
+/contact.component.ts:
+10:15:
+[37m      10 Γöé   
+templateUrl: [32m'./c
+ontact.component.html'
+[37m
+         Γò╡          
+      [32m~~~~~~~~~~~
+~~~~~~~~~~~~~~~[0m
+
+[39m[22m

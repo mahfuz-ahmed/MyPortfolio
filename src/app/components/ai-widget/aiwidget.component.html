@@ -1,0 +1,61 @@
+<!-- Chat Button -->
+<button (click)="toggleChat()" class="chat-toggle">
+    <div *ngIf="isOpen; else openIcon">
+        <lucide-icon [name]="X" class="w-6 h-6"></lucide-icon>
+    </div>
+    <ng-template #openIcon>
+        <div class="chat-icon-wrapper">
+            <lucide-icon [name]="MessageCircle" class="w-6 h-6"></lucide-icon>
+            <span class="online-indicator"></span>
+        </div>
+    </ng-template>
+</button>
+
+<!-- Chat Window -->
+<div *ngIf="isOpen" class="chat-window animate-fade-in">
+    <!-- Header -->
+    <div class="chat-header">
+        <div class="chat-avatar-wrapper">
+            <div class="chat-avatar">
+                <lucide-icon [name]="Sparkles" class="w-5 h-5 text-white"></lucide-icon>
+            </div>
+            <span class="avatar-status"></span>
+        </div>
+        <div class="chat-header-info">
+            <h3>AI Assistant</h3>
+            <p>Online • Instant replies</p>
+        </div>
+    </div>
+
+    <!-- Messages -->
+    <div class="messages-area">
+        <div *ngFor="let message of messages" class="message-wrapper" [ngClass]="message.isUser ? 'user' : 'assistant'">
+            <div class="message-bubble" [ngClass]="message.isUser ? 'user' : 'assistant'">
+                <p>{{message.text}}</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Questions -->
+    <div *ngIf="messages.length === 1" class="quick-questions">
+        <p>Quick questions:</p>
+        <div class="quick-questions-grid">
+            <button *ngFor="let question of quickQuestions" (click)="handleSend(question)" class="quick-question-btn">
+                {{question}}
+            </button>
+        </div>
+    </div>
+
+    <!-- Input -->
+    <div class="input-area">
+        <form (ngSubmit)="handleSend()" class="input-form">
+            <input [(ngModel)]="inputValue" name="chatInput" placeholder="Type your question..." class="chat-input" />
+            <button type="submit" class="send-btn">
+                <lucide-icon [name]="Send" class="w-4 h-4"></lucide-icon>
+            </button>
+        </form>
+        <div class="input-footer">
+            <p>Powered by AI • Instant responses</p>
+        </div>
+    </div>
+</div>

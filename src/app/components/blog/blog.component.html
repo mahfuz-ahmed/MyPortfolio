@@ -1,0 +1,42 @@
+<div class="blog-page">
+    <div class="blog-header">
+        <h1 class="blog-title">Technical <span class="gradient-text">Blog</span></h1>
+        <p class="blog-subtitle">Insights and tutorials on modern software development</p>
+    </div>
+
+    <div class="category-filters">
+        <button *ngFor="let category of categories" class="category-btn" [class.active]="selectedCategory === category"
+            (click)="selectCategory(category)">
+            {{ category }}
+        </button>
+    </div>
+
+    <div class="blog-grid">
+        <article *ngFor="let post of filteredPosts" class="blog-card">
+            <div class="blog-card-image">
+                <img [src]="post.image" [alt]="post.title">
+                <div class="blog-card-overlay">
+                    <span class="category-badge">{{ post.category }}</span>
+                </div>
+            </div>
+            <div class="blog-card-content">
+                <div class="blog-meta">
+                    <span class="blog-date">{{ post.date }}</span>
+                    <span class="blog-read-time">{{ post.readTime }}</span>
+                </div>
+                <h2 class="blog-card-title">{{ post.title }}</h2>
+                <p class="blog-card-description">{{ post.description }}</p>
+                <div class="blog-tags">
+                    <span *ngFor="let tag of post.tags" class="tag">{{ tag }}</span>
+                </div>
+                <a [routerLink]="['/blog', post.id]" class="read-more-btn">
+                    Read More
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </article>
+    </div>
+</div>

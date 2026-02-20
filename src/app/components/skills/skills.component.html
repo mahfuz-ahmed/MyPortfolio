@@ -1,0 +1,55 @@
+<section class="skills-section">
+    <div class="skills-bg"></div>
+
+    <div class="skills-container">
+        <!-- Section Header -->
+        <div class="section-header animate-fade-in">
+            <span class="section-subtitle">Technical Expertise</span>
+            <h2 class="section-title">Skills & Tech Stack</h2>
+            <p class="section-description">
+                Comprehensive expertise across the full development lifecycle, from
+                frontend to backend, cloud infrastructure to system architecture.
+            </p>
+        </div>
+
+        <!-- Skills Grid -->
+        <div class="skills-grid">
+            <div *ngFor="let category of skillCategories; let i = index" class="skill-card animate-fade-in"
+                [style.animation-delay]="i * 100 + 'ms'">
+
+                <!-- Icon -->
+                <div class="skill-icon-wrapper" [ngClass]="category.color">
+                    <lucide-icon [name]="category.icon" class="w-8 h-8 text-white"></lucide-icon>
+                </div>
+
+                <!-- Title -->
+                <h3 class="skill-card-title">{{category.title}}</h3>
+
+                <!-- Skills -->
+                <div class="skill-items">
+                    <div *ngFor="let skill of category.skills" class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">{{skill.name}}</span>
+                            <span class="skill-level">{{skill.level}}%</span>
+                        </div>
+                        <div class="skill-bar-bg">
+                            <div class="skill-bar-fill" [ngClass]="category.color" [style.width.%]="skill.level">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Additional Technologies -->
+        <div class="additional-tech animate-fade-in" style="animation-delay: 500ms;">
+            <p>Also experienced with:</p>
+            <div class="tech-tags">
+                <span *ngFor="let tech of additionalTech; let i = index" class="tech-tag"
+                    [style.animation-delay]="i * 50 + 'ms'">
+                    {{tech}}
+                </span>
+            </div>
+        </div>
+    </div>
+</section>

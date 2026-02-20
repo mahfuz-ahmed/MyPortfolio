@@ -1,0 +1,265 @@
+﻿[33mΓ¥»[39m Building...
+[32mΓ£ö[39m Building...
+Application bundle generation failed. [4.936 seconds]
+
+npx : [1m[31m[31mX 
+[41;31m[[41;97mERROR
+[41;31m][0m 
+[1mTS2593: Cannot 
+find name 'describe'. 
+Do you need to 
+install type 
+definitions for a 
+test runner? Try `npm 
+i --save-dev 
+@types/jest` or `npm 
+i --save-dev 
+@types/mocha` and 
+then add 'jest' or 
+'mocha' to the types 
+field in your 
+tsconfig.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+At line:1 char:1
++ npx ng build > 
+build_output_3.log 
+2>&1; Get-Content 
+-Path build_outpu ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: ([1m[31m   
+ [31mX...r-compile    
+r][0m:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+
+    src/app/app.compon
+ent.spec.ts:4:0:
+[37m      4 Γöé [32m
+describe[37m('AppComp
+onent', () => {
+        Γò╡ 
+[32m~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;9
+7mERROR[41;31m][0m 
+[1mTS2304: Cannot 
+find name 
+'beforeEach'.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/app.compon
+ent.spec.ts:5:2:
+[37m      5 Γöé   [3
+2mbeforeEach[37m(asyn
+c () => {
+        Γò╡   
+[32m~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;9
+7mERROR[41;31m][0m 
+[1mTS2593: Cannot 
+find name 'it'. Do 
+you need to install 
+type definitions for 
+a test runner? Try 
+`npm i --save-dev 
+@types/jest` or `npm 
+i --save-dev 
+@types/mocha` and 
+then add 'jest' or 
+'mocha' to the types 
+field in your 
+tsconfig.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/app.compon
+ent.spec.ts:11:2:
+[37m      11 Γöé   
+[32mit[37m('should 
+create the app', () 
+=> {
+         Γò╡   
+[32m~~[0m
+
+
+[31mX [41;31m[[41;9
+7mERROR[41;31m][0m 
+[1mTS2304: Cannot 
+find name 
+'expect'.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/app.compon
+ent.spec.ts:14:4:
+[37m      14 Γöé     
+[32mexpect[37m(app).
+toBeTruthy();
+         Γò╡     
+[32m~~~~~~[0m
+
+
+[31mX [41;31m[[41;9
+7mERROR[41;31m][0m 
+[1mTS2593: Cannot 
+find name 'it'. Do 
+you need to install 
+type definitions for 
+a test runner? Try 
+`npm i --save-dev 
+@types/jest` or `npm 
+i --save-dev 
+@types/mocha` and 
+then add 'jest' or 
+'mocha' to the types 
+field in your 
+tsconfig.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/app.compon
+ent.spec.ts:17:2:
+[37m      17 Γöé   
+[32mit[37m(`should 
+have the 
+'react-to-angular' 
+title`, () => {
+         Γò╡   
+[32m~~[0m
+
+
+[31mX [41;31m[[41;9
+7mERROR[41;31m][0m 
+[1mTS2304: Cannot 
+find name 
+'expect'.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/app.compon
+ent.spec.ts:20:4:
+[37m      20 Γöé     
+[32mexpect[37m(app.t
+itle).toEqual('react-t
+o-angular');
+         Γò╡     
+[32m~~~~~~[0m
+
+
+[31mX [41;31m[[41;9
+7mERROR[41;31m][0m 
+[1mTS2593: Cannot 
+find name 'it'. Do 
+you need to install 
+type definitions for 
+a test runner? Try 
+`npm i --save-dev 
+@types/jest` or `npm 
+i --save-dev 
+@types/mocha` and 
+then add 'jest' or 
+'mocha' to the types 
+field in your 
+tsconfig.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/app.compon
+ent.spec.ts:23:2:
+[37m      23 Γöé   
+[32mit[37m('should 
+render the app 
+container', () => {
+         Γò╡   
+[32m~~[0m
+
+
+[31mX [41;31m[[41;9
+7mERROR[41;31m][0m 
+[1mTS2304: Cannot 
+find name 
+'expect'.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/app.compon
+ent.spec.ts:27:4:
+[37m      27 Γöé     
+[32mexpect[37m(compi
+led.querySelector('mai
+n')).toBeTruthy();
+         Γò╡     
+[32m~~~~~~[0m
+
+
+[31mX [41;31m[[41;9
+7mERROR[41;31m][0m 
+[1mTS-992012: 
+Component imports 
+contains a 
+ModuleWithProviders 
+value, likely the 
+result of a 'Module.fo
+rRoot()'-style call. 
+These calls are not 
+used to configure 
+components and are 
+not valid in 
+standalone component 
+imports - consider 
+importing them in the 
+application bootstrap 
+instead.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/components
+/contact.component.ts:
+9:39:
+[37m      9 Γöé 
+...rmsModule, [32mLuc
+ideAngularModule.pick(
+{ Mail, Phone, 
+MapPin, Send,[37m...
+        Γò╡           
+    [32m~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;9
+7mERROR[41;31m][0m 
+[1mTS2322: Type 'Modu
+leWithProviders<Lucide
+AngularModule>' is 
+not assignable to 
+type 'readonly any[] 
+| Type<any>'.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/components
+/contact.component.ts:
+9:39:
+[37m      9 Γöé 
+...rmsModule, [32mLuc
+ideAngularModule.pick(
+{ Mail, Phone, 
+MapPin, Send,[37m...
+        Γò╡           
+    [32m~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m

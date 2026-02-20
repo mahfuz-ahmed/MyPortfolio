@@ -1,0 +1,138 @@
+<section id="contact" class="contact-section">
+    <div class="contact-bg"></div>
+
+    <div class="contact-container">
+        <!-- Section Header -->
+        <div class="section-header animate-fade-in">
+            <span class="section-subtitle">Get In Touch</span>
+            <h2 class="section-title">Let's Work Together</h2>
+            <p class="section-description">
+                Have a project in mind or want to discuss opportunities? I'd love to
+                hear from you. Send me a message and I'll respond within 24 hours.
+            </p>
+        </div>
+
+        <div class="contact-grid">
+            <!-- Contact Info Sidebar -->
+            <div class="contact-sidebar animate-fade-in slide-in-left">
+                <!-- Availability Status -->
+                <div class="availability-card">
+                    <div class="availability-header">
+                        <div class="status-indicator"></div>
+                        <h3>Available for Work</h3>
+                    </div>
+                    <p>Currently accepting new projects and full-time opportunities.</p>
+                </div>
+
+                <!-- Contact Methods -->
+                <div class="contact-methods">
+                    <h3>Contact Information</h3>
+
+                    <a href="mailto:mahfuz9432&#64;gmail.com" class="contact-item">
+                        <div class="contact-icon">
+                            <lucide-icon [name]="Mail" class="icon-primary"></lucide-icon>
+                        </div>
+                        <div class="contact-info-text">
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value">mahfuz9432&#64;gmail.com</span>
+                        </div>
+                    </a>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <lucide-icon [name]="Phone" class="icon-secondary"></lucide-icon>
+                        </div>
+                        <div class="contact-info-text">
+                            <span class="contact-label">Phone</span>
+                            <span class="contact-value">+8801315-011792</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <lucide-icon [name]="MapPin" class="icon-accent"></lucide-icon>
+                        </div>
+                        <div class="contact-info-text">
+                            <span class="contact-label">Location</span>
+                            <span class="contact-value">Nikunjo-2, Dhaka, Bangladesh</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Social Links -->
+                <div class="social-links">
+                    <h3>Connect with Me</h3>
+                    <div class="social-grid">
+                        <a *ngFor="let social of socials" [href]="social.href" class="social-btn"
+                            [style.background]="'linear-gradient(135deg, ' + (social.color || 'var(--primary), var(--secondary)') + ')'">
+                            <lucide-icon [name]="social.icon" class="w-5 h-5"></lucide-icon>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Resume Download -->
+                <button class="resume-btn">
+                    <lucide-icon [name]="Download" class="w-5 h-5"></lucide-icon>
+                    <a href="https://drive.google.com/file/d/1t0fWHv9K6EZQ-rmC_47pmu5cE-M_vYt7/view?usp=sharing"
+                        target="_blank" rel="noopener noreferrer" class="timeline-cta-btn">
+                        Download Resume
+                    </a>
+                </button>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-wrapper animate-fade-in slide-in-right" style="animation-delay: 200ms">
+                <h3>Send Me a Message</h3>
+                <form (ngSubmit)="handleSubmit()" #contactForm="ngForm">
+                    <div class="form-grid two-col">
+                        <div class="form-group">
+                            <label>Your Name *</label>
+                            <input required [(ngModel)]="formData.name" name="name" placeholder="John Doe"
+                                class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label>Your Email *</label>
+                            <input required type="email" [(ngModel)]="formData.email" name="email"
+                                placeholder="john@example.com" class="form-input">
+                        </div>
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 1.5rem;">
+                        <label>Subject *</label>
+                        <input required [(ngModel)]="formData.subject" name="subject" placeholder="Project Discussion"
+                            class="form-input">
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 2rem;">
+                        <label>Message *</label>
+                        <textarea required [(ngModel)]="formData.message" name="message"
+                            placeholder="Tell me about your project..." class="form-textarea"></textarea>
+                    </div>
+
+                    <!-- Success/Error Message -->
+                    <div *ngIf="submitMessage" class="submit-message" [class.success]="submitSuccess"
+                        [class.error]="!submitSuccess"
+                        style="margin-bottom: 1rem; padding: 1rem; border-radius: 0.5rem; text-align: center;"
+                        [style.background-color]="submitSuccess ? 'rgba(34, 197, 94, 0.1)' : 'rgba(239, 68, 68, 0.1)'"
+                        [style.color]="submitSuccess ? 'rgb(34, 197, 94)' : 'rgb(239, 68, 68)'"
+                        [style.border]="submitSuccess ? '1px solid rgba(34, 197, 94, 0.3)' : '1px solid rgba(239, 68, 68, 0.3)'">
+                        {{ submitMessage }}
+                    </div>
+
+                    <button type="submit" [disabled]="!contactForm.form.valid || isSubmitting" class="submit-btn">
+                        <span *ngIf="!isSubmitting">Send Message</span>
+                        <span *ngIf="isSubmitting">Sending...</span>
+                        <lucide-icon [name]="Send" class="w-5 h-5"></lucide-icon>
+                    </button>
+                </form>
+
+                <div class="form-footer">
+                    <p>
+                        I typically respond within 24 hours. For urgent matters, please
+                        call or connect via LinkedIn.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

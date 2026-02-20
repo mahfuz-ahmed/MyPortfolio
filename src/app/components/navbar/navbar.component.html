@@ -1,0 +1,25 @@
+<nav class="navbar" [class.scrolled]="isScrolled">
+    <div class="nav-container">
+        <!-- Logo -->
+        <div class="nav-logo" (click)="handleNavClick(navLinks[0])">
+            <span class="logo-text">Mahfuz <span class="gradient-text">Ahmed</span></span>
+        </div>
+
+        <!-- Desktop Links -->
+        <ul class="nav-links">
+            <li *ngFor="let link of navLinks">
+                <a (click)="handleNavClick(link)" class="nav-link" [class.active]="isActive(link)">
+                    {{link.label}}
+                    <div class="link-indicator"></div>
+                </a>
+            </li>
+        </ul>
+
+        <!-- Mobile Menu Button (Optional/Future) -->
+        <div class="mobile-menu-btn">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </div>
+</nav>

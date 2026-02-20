@@ -1,8 +1,13 @@
-# ReactToAngular
+# Mahfuz Ahmed - Professional Portfolio
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.21.
+This is a modern, premium developer portfolio built with Angular. It features a technical blog, media presentations, and a showcase of professional skills and projects.
 
-## Development server
+## Tech Stack
+- **Frontend:** Angular 18, TypeScript, Tailwind CSS
+- **Design:** Glassmorphism, Gradient aesthetics, Lucide Icons
+- **Features:** Blog with detailed view, Category filtering, Responsive timeline
+
+## Getting Started
 
 Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
 

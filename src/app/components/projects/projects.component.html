@@ -1,0 +1,75 @@
+<section id="projects" class="projects-section">
+    <div class="projects-bg"></div>
+
+    <div class="projects-container">
+        <!-- Section Header -->
+        <div class="section-header animate-fade-in">
+            <span class="section-subtitle">Portfolio</span>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-description">
+                A selection of enterprise-grade applications I've architected and
+                developed, showcasing scalability, performance, and modern best
+                practices.
+            </p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filter-container animate-fade-in" style="animation-delay: 200ms">
+            <lucide-icon [name]="Filter" class="filter-icon"></lucide-icon>
+            <button *ngFor="let category of categories" (click)="setCategory(category)" class="filter-btn"
+                [class.active]="selectedCategory === category">
+                {{category}}
+            </button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+            <div *ngFor="let project of filteredProjects; let i = index" class="project-item animate-fade-in"
+                [style.animation-delay]="(i * 100) + 'ms'">
+                <!-- Card -->
+                <div class="project-card">
+                    <!-- Image -->
+                    <div class="project-image-wrapper">
+                        <img [src]="project.image" [alt]="project.title" class="project-image" />
+                        <div class="project-overlay"></div>
+
+                        <!-- Overlay buttons -->
+                        <div class="project-actions">
+                            <button class="action-btn live-btn">
+                                <lucide-icon [name]="ExternalLink" class="btn-icon"></lucide-icon>
+                                Live Demo
+                            </button>
+                            <button class="action-btn code-btn">
+                                <lucide-icon [name]="Github" class="btn-icon"></lucide-icon>
+                                Code
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Content -->
+                    <div class="project-content">
+                        <h3 class="project-title">{{project.title}}</h3>
+                        <p class="project-description">
+                            {{project.description}}
+                        </p>
+
+                        <!-- Technologies -->
+                        <div class="project-tags">
+                            <span *ngFor="let tech of project.technologies" class="tech-tag">
+                                {{tech}}
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- View More -->
+        <!-- <div class="view-more-container animate-fade-in" style="animation-delay: 500ms">
+            <button class="view-more-btn">
+                View All Projects
+                <lucide-icon [name]="ExternalLink" class="btn-icon-right"></lucide-icon>
+            </button>
+        </div> -->
+    </div>
+</section>
